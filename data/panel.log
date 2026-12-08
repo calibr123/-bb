@@ -1,0 +1,5 @@
+2026-12-08 00:27:08,380 INFO collector: collector listening on 0.0.0.0:8080, c2=https://desktop-udekt1k.tail6ae1ed.ts.net, limit=45 MB
+2026-12-08 00:27:09,258 INFO aiogram.dispatcher: Start polling
+2026-12-08 00:27:09,358 INFO aiogram.dispatcher: Run polling for bot @stealcryptobuildbot id=9030450320 - 'Phi🎣'
+2026-12-08 00:27:11,554 INFO aiogram.event: Update id=550659088 is handled. Duration 969 ms by bot id=9030450320
+2026-12-08 00:27:30,880 INFO aiogram.event: Update id=550659089 is handled. Duration 17344 ms by bot id=9030450320
